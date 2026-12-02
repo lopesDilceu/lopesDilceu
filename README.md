@@ -6,7 +6,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/Brazil-009C3B?style=flat-square&logo=googlemaps&logoColor=white" alt="Brazil">
-  <img src="https://img.shields.io/badge/English-C2-2F6FED?style=flat-square" alt="English C2">
+  <img src="https://img.shields.io/badge/English-C1-2F6FED?style=flat-square" alt="English C1">
   <img src="https://img.shields.io/badge/Open%20to%20remote%20work-1F883D?style=flat-square" alt="Open to remote work">
 </p>
 
@@ -14,7 +14,7 @@
 
 Full-Stack Developer at **Hero Sistemas**, where I build a beverage delivery platform end to end — Laravel and Node.js on the backend, and the Flutter app store staff use to manage stock.
 
-BSc in Information Systems, Universidade Estadual de Montes Claros. Fluent in English (C2), Portuguese native.
+BSc in Information Systems, Universidade Estadual de Montes Claros. Advenced in English (C1), Portuguese native.
 
 <br>
 
